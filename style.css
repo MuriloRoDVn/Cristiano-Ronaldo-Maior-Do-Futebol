@@ -1,0 +1,133 @@
+body 
+{
+    margin: 0;
+    padding-top: 100px;
+    text-align: center;
+    background: linear-gradient(100deg, white, #FEBE10, rgb(43, 160, 255), white)
+    
+}
+
+
+header
+{
+    text-align: center;
+    margin: 10px 0;
+    padding: 0px;
+}
+
+
+#name
+{
+    font-size: 70px;
+}
+
+
+.profile
+{
+    border-radius: 50%;
+}
+
+
+#welcome
+{
+    position: absolute;
+    bottom: 0;
+    background: white 0%, white 100%;
+    display: table;
+    width: 100%;
+    height: 100%;
+    font-family: "Roboto Condensed", sans-serif;
+    color: rgb(224, 0, 0)
+}
+
+
+.menu
+{
+    list-style: none;
+    position: absolute;
+    top: 10px;
+    right: 30px;
+    z-index: 10;
+    cursor: pointer;
+}
+
+
+.links
+{
+    float: left;
+    padding-top: 5px;
+    padding-left: 9px;
+    padding-right: 9px;
+    padding-bottom: 5px;
+    font-family: fantasy;
+    font-size: 20px;
+}
+
+
+#bio
+{
+    text-align: center;
+    font-family: "Roboto Condensed", sans-serif; 
+}
+
+
+
+
+
+.line
+{
+    font-size: 20px;
+}
+
+#carreira
+{
+    text-align: center;
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+
+
+
+.line2
+{
+    font-size: 20px;
+}
+#vida
+{
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+
+
+.line3
+{
+    font-size: 20px;
+}
+
+.cr7
+{
+    border-radius: 50%;
+}
+
+
+
+#campeao
+{
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+.line4
+{
+    font-size: 20px;
+}
+
+#gols
+{
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+.line5
+{
+    font-size: 20px;
+}
+
